@@ -1,30 +1,37 @@
-## Ola! Eu sou Mateus Cesar de Araujo
-### Bem vindo ao meu Repositorio!
+# Olá, eu sou o Mateus Cesar de Araújo 👋
 
-<div align="center">
-  <a href="https://github.com/MateusCDev"> 
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=MateusCDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusCDev&layout=compact&langs_count=7&theme=radical"/>
+Atuo como **Assistente de Projetos Sênior** na **Voanet Tecnologia da Informação** (Candeias, BA), transformando dados operacionais de redes FTTx em indicadores, dashboards gerenciais e automações internas.
 
-</div>
+🎓 Pós-graduando em **Engenharia de Dados** na PUC Minas (2026–2027) e Tecnólogo em **Internet das Coisas** (Cruzeiro do Sul, 2024).  
+🏅 Certificado **Microsoft Fabric Analytics Engineer Associate (DP-600)** e **Azure Data Fundamentals (DP-900)**.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Mateus-Py" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img align="center" alt="Mateus-Pandas" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" /> 
-  <img align="center" alt="Mateus-Numpy" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/>
-  <img align="center" alt="Mateus-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" />
-  <img align="center" alt="Ubiratan-Linux" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-  <img align="center" alt="Ubiratan-MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Mateus-Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" />         
-</div>
+## 📊 Impacto em projetos reais
+- **80% de eficiência** identificada na comparação entre equipes internas, embasando decisão de transição de serviço.
+- **68% de redução no retrabalho** por meio de padronização e melhorias nos fluxos de atendimento.
+- **+110 testes automatizados** na suíte interna **InfraTools** (integração OZmap + NetBox via API, leitura de arquivos OTDR, viabilidade FTTH e apoio com IA).
 
-##
+## 🛠️ Stack técnica
+- **Linguagens & Consulta:** SQL (PostgreSQL, DuckDB, MySQL, SQL Server), Python (Pandas, Plotly), DAX, KQL, JavaScript
+- **BI & Visualização:** Power BI, Looker Studio, Excel / Google Sheets
+- **Engenharia & Cloud:** Microsoft Fabric, Databricks, PySpark, ETL/ELT, Modelagem Dimensional / Data Warehouse, OCI
+- **Telecom & Operações:** OZmap, NetBox, redes FTTx, análise OTDR, Git / GitHub
 
-<div> 
- <a href = "mailto:mateus.cesararaujo@hotmail.com"><img src=https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white target="_blank"></a>
-  <a href="https://www.linkedin.com/in/mateusca/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-   ![Snake animation](https://github.com/MateusCDev/MateusCDev/blob/output/github-contribution-grid-snake.svg)
-  
-</div>  
- 
+## 🚀 Projetos em destaque
+- **[InfraTools — Suíte Operacional de Telecom](https://mateuscdev.github.io/infratools-demo/):** demo interativa com foco em rotina de engenharia/campo (OTDR, OZmap, NetBox e viabilidade FTTH).
+- **[Conectividade Digital na Bahia](https://github.com/MateusCDev/anatel-conectividade-bahia):** pipeline de dados da Anatel (IBC 2021–2025, 417 municípios) e IBGE em arquitetura Bronze → Silver → Gold com Python, Pandas, DuckDB e SQL.
+- **Análise de Churn em Telecom:** geração de base, consultas em PostgreSQL e dashboard executivo em Power BI.
+- **ETL / ELT — NetBox:** notebook público com extração, tratamento e carga de ativos de rede.
+
+## 🎓 Certificações
+- Microsoft Certified: **Fabric Analytics Engineer Associate (DP-600)**
+- Microsoft Certified: **Azure Data Fundamentals (DP-900)**
+- **Databricks** — Fundamentals of Lakehouse Technology
+- **Oracle Cloud Infrastructure (OCI)** — Foundations Associate
+- **Google** — Data Analytics Professional Certificate
+- **FM2S** — Lean Six Sigma Yellow Belt
+
+## 📬 Onde me encontrar
+- 🌐 Portfólio: [mateuscdev.github.io](https://mateuscdev.github.io/)
+- 💼 LinkedIn: [linkedin.com/in/mateusca](https://www.linkedin.com/in/mateusca/)
+- ✍️ Artigos: [medium.com/@mateus.cesararaujo](https://medium.com/@mateus.cesararaujo)
+- 📧 E-mail: mateus.cesararaujo@hotmail.com
